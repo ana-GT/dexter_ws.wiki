@@ -15,9 +15,9 @@
 
 4. Add a COLCON_IGNORE to the trac_ik_kinematics_plugin package, to avoid installing all MoveIt dependencies:
    ```
-  cd src/trac_ik/trac_ik_kinematics_plugin
-  touch COLCON_IGNORE
-  ``` 
+   cd src/trac_ik/trac_ik_kinematics_plugin
+   touch COLCON_IGNORE
+   ``` 
 
 5. Build
    ```
