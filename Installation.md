@@ -25,7 +25,7 @@
    ```
 
 
-To run Rviz sim:
+## To run Rviz sim:
 
 In a regular machine:
 
