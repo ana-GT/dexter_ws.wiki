@@ -16,11 +16,11 @@
 4. Add a COLCON_IGNORE to the trac_ik_kinematics_plugin package, to avoid installing all MoveIt dependencies:
    ```
    touch src/trac_ik/trac_ik_kinematics_plugin/COLCON_IGNORE
-touch src/franka_ros2/joint_effort_trajectory_controller/COLCON_IGNORE
-touch src/franka_ros2/franka_hardware/COLCON_IGNORE
-touch src/franka_ros2/franka_gripper/COLCON_IGNORE
-touch src/franka_ros2/franka_example_controllers/COLCON_IGNORE
-touch src/franka_ros2/franka_moveit_config/COLCON_IGNORE
+   touch src/franka_ros2/joint_effort_trajectory_controller/COLCON_IGNORE
+   touch src/franka_ros2/franka_hardware/COLCON_IGNORE 
+   touch src/franka_ros2/franka_gripper/COLCON_IGNORE
+   touch src/franka_ros2/franka_example_controllers/COLCON_IGNORE
+   touch src/franka_ros2/franka_moveit_config/COLCON_IGNORE
    ``` 
 
 5. Build
