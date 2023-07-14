@@ -18,3 +18,8 @@ To switch to default:
 ```
 docker context use default
 ```
+
+To see container name:
+```
+docker container ls
+```
