@@ -17,6 +17,18 @@
    ```
    cd src/trac_ik/trac_ik_kinematics_plugin
    touch COLCON_IGNORE
+   cd src/trac_ik/trac_ik_python
+   touch COLCON_IGNORE
+   cd src/franka_ros2/joint_effort_trajectory_controller
+   touch COLCON_IGNORE
+   cd src/franka_ros2/franka_hardware
+   touch COLCON_IGNORE
+   cd src/franka_ros2/franka_gripper
+   touch COLCON_IGNORE
+   cd src/franka_ros2/franka_example_controllers
+   touch COLCON_IGNORE
+   cd src/franka_ros2/franka_moveit_config
+   touch COLCON_IGNORE
    ``` 
 
 5. Build
