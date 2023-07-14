@@ -23,3 +23,21 @@
    ```
    colcon build
    ```
+
+
+To run Rviz sim:
+
+In a regular machine:
+
+```
+xhost local:root
+cd ~/ros2/dexter_ws 
+docker exec -it dexter_rolling_container bash
+```
+
+
+PS.-
+To see container name:
+```
+docker container ls
+```
