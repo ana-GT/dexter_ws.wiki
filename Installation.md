@@ -41,7 +41,4 @@ docker exec -it dexter_rolling_container bash
 
 
 PS.-
-To see container name:
-```
-docker container ls
-```
+If you have trouble exporting TRAC_IK. Try deleting the export_ament_target, and just keep the export_ament_libraries instead. I had a problem with the package jose and that fixed it.
